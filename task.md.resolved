@@ -1,0 +1,17 @@
+# AI Assistant Implementation Tasks
+
+- [ ] Plan and get approval for the architecture.
+- [ ] Initialize backend setup.
+  - [ ] Create `server` directory and [package.json](file:///f:/Anik%20protpolio/package.json).
+  - [ ] Setup Express server and MongoDB connection.
+  - [ ] Create MongoDB models for memory.
+  - [ ] Integrate AI API (e.g., Gemini) with memory logic.
+- [ ] Implement Frontend UI.
+  - [ ] Create `assistant.html` layout.
+  - [ ] Implement `assistant.js` for chat logic and API calls.
+  - [ ] Refine CSS for a premium AI assistant look.
+- [ ] Integrate into main site.
+  - [ ] Link from [index.html](file:///f:/Anik%20protpolio/index.html) to the assistant page.
+- [ ] Verification.
+  - [ ] Test memory retention in MongoDB.
+  - [ ] Test chat functionality.

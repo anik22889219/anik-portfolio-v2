@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Anik - Web Developer & Digital Creator Portfolio. Building premium digital experiences." />
+    <title>Anik | Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Fira+Code:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <div class="nav-logo monospace">ANIK</div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link monospace">Home</a>
+            <a href="#about" class="nav-link monospace">About</a>
+            <a href="#skills" class="nav-link monospace">Skills</a>
+            <a href="#projects" class="nav-link monospace">Work</a>
+            <a href="#contact" class="nav-link monospace">Contact</a>
+        </div>
+        <button class="btn-hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#hero" class="mobile-nav-link" data-close>Home</a>
+            <a href="#about" class="mobile-nav-link" data-close>About</a>
+            <a href="#skills" class="mobile-nav-link" data-close>Skills</a>
+            <a href="#projects" class="mobile-nav-link" data-close>Work</a>
+            <a href="#contact" class="mobile-nav-link" data-close>Contact</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero" class="section hero-section">
+        <canvas id="particleCanvas"></canvas>
+        <div class="container hero-content">
+            <div class="hero-meta reveal-up">
+                <span class="monospace text-accent">Portfolio — 2024</span>
+                <span class="monospace text-secondary hero-status">&#9679; Available for work</span>
+            </div>
+            <h1 class="hero-title reveal-up delay-1">
+                <span class="hero-name">Anik</span><br />
+                <span class="hero-line-2"><span class="underline-yellow">Web</span> Dev</span><br />
+                <span class="hero-line-3">& Creator.</span>
+            </h1>
+            <p class="hero-desc monospace reveal-up delay-2">
+                Crafting immersive digital experiences with<br />
+                code, design & relentless creativity.
+            </p>
+            <div class="hero-cta reveal-up delay-3">
+                <a href="#projects" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-ghost monospace">Get in touch ↓</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="monospace">Scroll</span>
+        </div>
+    </section>
+
+    <!-- MARQUEE TICKER -->
+    <div class="marquee-section" aria-hidden="true">
+        <div class="marquee-track">
+            <span class="marquee-item">Web Development</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">UI / UX Design</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">Creative Coding</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">JavaScript</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">React.js</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">Node.js</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">CSS Animation</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">Full Stack Dev</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <!-- duplicate for seamless loop -->
+            <span class="marquee-item">Web Development</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">UI / UX Design</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">Creative Coding</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">JavaScript</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">React.js</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">Node.js</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">CSS Animation</span>
+            <span class="marquee-dot text-accent">✦</span>
+            <span class="marquee-item">Full Stack Dev</span>
+            <span class="marquee-dot text-accent">✦</span>
+        </div>
+    </div>
+
+    <!-- ABOUT / IMAGE SEQUENCE -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Image Sequence Column -->
+                <div class="image-seq-wrapper">
+                    <div class="image-sequence-container" id="seqContainer">
+                        <img id="anik-portrait" src="/anik-photo/ezgif-frame-001.jpg" alt="Anik Portrait"
+                            class="anik-portrait-img" />
+                        <div class="img-grain-overlay"></div>
+                        <div class="img-border-accent"></div>
+                    </div>
+                    <div class="seq-scroll-hint monospace reveal-up">↕ Scroll to animate</div>
+                </div>
+                <!-- About Text Column -->
+                <div class="about-text">
+                    <div class="section-label monospace text-accent reveal-up">// About Me</div>
+                    <h2 class="about-heading reveal-up delay-1">
+                        Turning ideas<br />into <span class="underline-yellow">reality</span>.
+                    </h2>
+                    <div class="about-stats reveal-up delay-2">
+                        <div class="stat-item">
+                            <span class="stat-number text-accent">03+</span>
+                            <span class="stat-label monospace">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number text-accent">20+</span>
+                            <span class="stat-label monospace">Projects Built</span>
+                        </div>
+                    </div>
+                    <p class="about-desc monospace reveal-up delay-3">
+                        I'm a passionate Web Developer focused on building high-performance,
+                        pixel-perfect digital experiences. I blend technical precision with
+                        aesthetic vision to craft interfaces that don't just work—they inspire.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS — Scrolling Text Columns -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-label monospace text-accent reveal-up">// What I Do</div>
+            <h2 class="skills-heading reveal-up delay-1">Core <span class="underline-yellow">Skills</span></h2>
+        </div>
+
+        <!-- Scrolling text columns (like certusvc approach) -->
+        <div class="skills-columns-wrapper">
+            <!-- Column scrolling UP -->
+            <div class="skills-col" id="colUp">
+                <div class="skills-col-inner col-scroll-up">
+                    <div class="skill-tag">HTML5</div>
+                    <div class="skill-tag">CSS3</div>
+                    <div class="skill-tag">JavaScript</div>
+                    <div class="skill-tag">TypeScript</div>
+                    <div class="skill-tag">React.js</div>
+                    <div class="skill-tag">Next.js</div>
+                    <div class="skill-tag">Node.js</div>
+                    <div class="skill-tag">Express.js</div>
+                    <!-- duplicate -->
+                    <div class="skill-tag">HTML5</div>
+                    <div class="skill-tag">CSS3</div>
+                    <div class="skill-tag">JavaScript</div>
+                    <div class="skill-tag">TypeScript</div>
+                    <div class="skill-tag">React.js</div>
+                    <div class="skill-tag">Next.js</div>
+                    <div class="skill-tag">Node.js</div>
+                    <div class="skill-tag">Express.js</div>
+                </div>
+            </div>
+            <!-- Column scrolling DOWN -->
+            <div class="skills-col" id="colDown">
+                <div class="skills-col-inner col-scroll-down">
+                    <div class="skill-tag">MongoDB</div>
+                    <div class="skill-tag">PostgreSQL</div>
+                    <div class="skill-tag">REST APIs</div>
+                    <div class="skill-tag">Git & GitHub</div>
+                    <div class="skill-tag">Figma</div>
+                    <div class="skill-tag">GSAP</div>
+                    <div class="skill-tag">Tailwind CSS</div>
+                    <div class="skill-tag">Docker</div>
+                    <!-- duplicate -->
+                    <div class="skill-tag">MongoDB</div>
+                    <div class="skill-tag">PostgreSQL</div>
+                    <div class="skill-tag">REST APIs</div>
+                    <div class="skill-tag">Git & GitHub</div>
+                    <div class="skill-tag">Figma</div>
+                    <div class="skill-tag">GSAP</div>
+                    <div class="skill-tag">Tailwind CSS</div>
+                    <div class="skill-tag">Docker</div>
+                </div>
+            </div>
+            <!-- Column scrolling UP -->
+            <div class="skills-col" id="colUp2">
+                <div class="skills-col-inner col-scroll-up">
+                    <div class="skill-tag">Web Animation</div>
+                    <div class="skill-tag">UI Design</div>
+                    <div class="skill-tag">Responsive Layout</div>
+                    <div class="skill-tag">SEO</div>
+                    <div class="skill-tag">Performance</div>
+                    <div class="skill-tag">WebGL</div>
+                    <div class="skill-tag">Three.js</div>
+                    <div class="skill-tag">Vite</div>
+                    <!-- duplicate -->
+                    <div class="skill-tag">Web Animation</div>
+                    <div class="skill-tag">UI Design</div>
+                    <div class="skill-tag">Responsive Layout</div>
+                    <div class="skill-tag">SEO</div>
+                    <div class="skill-tag">Performance</div>
+                    <div class="skill-tag">WebGL</div>
+                    <div class="skill-tag">Three.js</div>
+                    <div class="skill-tag">Vite</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Big stat line -->
+        <div class="container skills-stat-line reveal-up">
+            <span class="monospace text-secondary">Building the web, one line at a time</span>
+            <span class="stat-big text-accent">100%</span>
+            <span class="monospace text-secondary">Passion Driven</span>
+        </div>
+    </section>
+
+    <!-- PROJECTS (Horizontal Scroll) -->
+    <section id="projects" class="section projects-horizontal-section">
+        <div class="horizontal-scroll-track" id="horizontalTrack">
+            <div class="horizontal-sticky-inner">
+
+                <!-- Background Title (Sliding Parallax) -->
+                <div class="horizontal-bg-title monospace" id="bgTitle">SELECTED WORKS</div>
+
+                <div class="horizontal-items-wrapper" id="horizontalItems">
+
+                    <!-- Project 01 -->
+                    <div class="horizontal-item">
+                        <div class="project-card">
+                            <div class="project-img-placeholder">
+                                <span class="monospace text-secondary">PROJECT 01</span>
+                                <div class="img-accent-border"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-num monospace text-accent">01 // 2024</span>
+                                <h3 class="project-display-title">E-Commerce<br /><span class="text-accent">& Digital
+                                        Store</span></h3>
+                                <div class="project-tags">
+                                    <span class="tag monospace">Next.js</span>
+                                    <span class="tag monospace">Tailwind</span>
+                                    <span class="tag monospace">Stripe</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 02 -->
+                    <div class="horizontal-item">
+                        <div class="project-card">
+                            <div class="project-img-placeholder">
+                                <span class="monospace text-secondary">PROJECT 02</span>
+                                <div class="img-accent-border"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-num monospace text-accent">02 // 2024</span>
+                                <h3 class="project-display-title">Creative<br />Dashboard</h3>
+                                <div class="project-tags">
+                                    <span class="tag monospace">React</span>
+                                    <span class="tag monospace">Framer</span>
+                                    <span class="tag monospace">D3.js</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 03 -->
+                    <div class="horizontal-item">
+                        <div class="project-card">
+                            <div class="project-img-placeholder">
+                                <span class="monospace text-secondary">PROJECT 03</span>
+                                <div class="img-accent-border"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-num monospace text-accent">03 // 2023</span>
+                                <h3 class="project-display-title">Visual Identity<br />System</h3>
+                                <div class="project-tags">
+                                    <span class="tag monospace">Branding</span>
+                                    <span class="tag monospace">SVG</span>
+                                    <span class="tag monospace">GSAP</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 04 -->
+                    <div class="horizontal-item">
+                        <div class="project-card">
+                            <div class="project-img-placeholder">
+                                <span class="monospace text-secondary">PROJECT 04</span>
+                                <div class="img-accent-border"></div>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-num monospace text-accent">04 // 2023</span>
+                                <h3 class="project-display-title">Real-time<br />Chat Engine</h3>
+                                <div class="project-tags">
+                                    <span class="tag monospace">Node.js</span>
+                                    <span class="tag monospace">Socket.io</span>
+                                    <span class="tag monospace">Redis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-inner">
+            <div class="section-label monospace text-accent reveal-up">// Get In Touch</div>
+            <h2 class="contact-heading reveal-up delay-1">
+                Let's build<br /><span class="underline-yellow">something</span><br />great.
+            </h2>
+            <div class="contact-links reveal-up delay-2">
+                <a href="mailto:anik@example.com" class="contact-link-item">
+                    <span class="monospace text-secondary">Email</span>
+                    <span class="contact-value">anik@example.com ↗</span>
+                </a>
+                <a href="#" class="contact-link-item">
+                    <span class="monospace text-secondary">LinkedIn</span>
+                    <span class="contact-value">linkedin.com/in/anik ↗</span>
+                </a>
+                <a href="#" class="contact-link-item">
+                    <span class="monospace text-secondary">GitHub</span>
+                    <span class="contact-value">github.com/anik ↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-container">
+        <div class="container footer-content">
+            <div class="monospace text-secondary">© 2024 Anik. All rights reserved.</div>
+            <div class="monospace text-secondary footer-built">Built with passion & code.</div>
+        </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant | Anik's Portfolio</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/css/assistant.css">
+</head>
+
+<body class="assistant-page">
+    <nav class="navbar">
+        <a href="/" class="logo">ANIK</a>
+        <a href="/" class="back-link">Return to Portfolio</a>
+    </nav>
+
+    <main class="assistant-container">
+        <div class="assistant-header">
+            <div class="ai-avatar">AI</div>
+            <h1>Portfolio Assistant</h1>
+            <p>I can help you explore Anik's work or remember things for later.</p>
+        </div>
+
+        <div class="chat-window" id="chat-window">
+            <div class="message ai-message">
+                Hello! I'm Anik's AI assistant. I have a memory connected to MongoDB. What would you like to know or
+                tell me?
+            </div>
+        </div>
+
+        <form id="chat-form" class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Type a message or say 'Remember: [fact]'..."
+                autocomplete="off" required>
+            <button type="submit" class="send-btn" aria-label="Send message">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+        </form>
+    </main>
+
+    <script src="/js/assistant.js" type="module"></script>
+</body>
+
+</html>
